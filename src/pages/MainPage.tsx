@@ -55,6 +55,7 @@ const MainPage = () => {
         <option>Granddaddy Purple</option>
         <option>Cocaine</option>
         <option>Meth</option>
+        <option>Mushrooms</option>
       </select>
 
       <h2>Select Desired Effects</h2>

@@ -16,7 +16,8 @@ const BaseDrugs: Record<string, string | null> = {
   "Green Crack": "Energizing",
   "Granddaddy Purple": "Sedating",
   "Cocaine": null,
-  "Meth": null
+  "Meth": null,
+  "Mushrooms": null
 };
 
 export class MixingService {

@@ -98,6 +98,7 @@ Each ingredient has:
 | Granddaddy Purple | Sedating |
 | Cocaine | (none) |
 | Meth | (none) |
+| Mushrooms | (none) |
 
 Note: The `BaseDrugs` record is defined in both `MixingService.ts` and `MixPreviewPage.tsx`.
 
